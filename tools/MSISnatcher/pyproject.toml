@@ -1,0 +1,15 @@
+[project]
+name = "msisnatcher"
+version = "1.0.0"
+requires-python = ">=3.13,<3.15"
+dependencies = [
+    "pymsilib>=1.0.1",
+    "colorama",
+    "pefile",
+]
+
+[project.scripts]
+msisnatcher = "msisnatcher:main"
+
+[tool.uv]
+find-links = ["wheels"]

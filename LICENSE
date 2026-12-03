@@ -1,0 +1,132 @@
+MIT License
+
+Copyright (c) 2026 Fortra
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+
+================================================================================
+THIRD-PARTY SOFTWARE
+================================================================================
+
+This repository includes and redistributes certain third-party tools in binary
+form for use in security training exercises. Each such component is the
+property of its respective copyright holder and is governed by its own license
+terms as indicated below. Redistribution of these components is made in
+accordance with their respective licenses. Recipients of this repository must
+comply with each component's license when using or further distributing these
+tools.
+
+
+1. WiX Toolset 3.11 (tools/wix/)
+
+   Copyright (c) .NET Foundation and contributors
+   License: Microsoft Reciprocal License (MS-RL)
+   Full license text: tools/wix/LICENSE.TXT
+   Source: https://wixtoolset.org
+
+   The WiX Toolset binaries are redistributed under the terms of the
+   Microsoft Reciprocal License (MS-RL). The MS-RL requires that any
+   redistribution of files containing code from the software include a copy
+   of the license, which is provided at tools/wix/LICENSE.TXT.
+
+
+2. GadgetToJScript (tools/GadgetToJScript/)
+
+   Copyright (c) med0x2e
+   License: GNU General Public License v3.0 (GPL-3.0)
+   Source: https://github.com/med0x2e/GadgetToJScript
+
+   GadgetToJScript is redistributed under the terms of the GNU General
+   Public License v3.0. Recipients may obtain the corresponding source code
+   from the upstream repository listed above.
+
+
+3. NDesk.Options (tools/GadgetToJScript/NDesk.Options.dll)
+
+   Copyright (c) Jonathan Pryor
+   License: MIT
+   Source: https://github.com/gibbed/NDesk.Options
+
+   Bundled with GadgetToJScript as a runtime dependency. Redistributed
+   under the MIT license.
+
+
+4. SuperOrca (tools/SuperORCA/)
+
+   Copyright (c) Pantaray Research Ltd.
+   License: Freeware
+   Homepage: https://www.pantaray.com/msi_super_orca.html
+
+   SuperOrca is a freeware MSI table editor distributed at no charge by
+   Pantaray Research Ltd. It is included here as an optional visual
+   inspection tool for training participants. Pantaray Research Ltd. retains
+   all rights to this software. Users should consult the publisher's terms
+   at the homepage listed above.
+
+
+5. lessmsi (tools/lessmsi/)
+
+   Copyright (c) Scott Willeke
+   License: MIT
+   Source: https://github.com/activescott/lessmsi
+
+   lessmsi is redistributed under the MIT license.
+
+
+================================================================================
+THIRD-PARTY MSI INSTALLERS (NOT REDISTRIBUTED)
+================================================================================
+
+The following third-party MSI installer packages are NOT included in this
+repository. They are downloaded at runtime by the script target/download.ps1
+directly from each publisher's official distribution channel. This repository
+does not redistribute, modify, or sublicense these installers in any form.
+They are used solely as unmodified demonstration targets in the security
+training exercises to illustrate MSI-based attack techniques.
+
+Each installer is the property of its respective copyright holder and is
+subject to its own license terms. Users are responsible for ensuring their
+use of these installers complies with the applicable license.
+
+  PuTTY 0.67
+    Copyright (c) Simon Tatham
+    License: MIT
+    Official source: https://www.chiark.greenend.org.uk/~sgtatham/putty/
+
+  KeePass 2.61
+    Copyright (c) Dominik Reichl
+    License: GNU General Public License v2.0 or later (GPL-2.0-or-later)
+    Official source: https://keepass.info
+
+  GitHub CLI 2.94.0
+    Copyright (c) GitHub, Inc.
+    License: MIT
+    Official source: https://github.com/cli/cli
+
+  Notepad++ 8.9.6.4
+    Copyright (c) Don Ho
+    License: GNU General Public License v3.0 (GPL-3.0)
+    Official source: https://notepad-plus-plus.org
+
+  WireGuard 0.5.3
+    Copyright (c) WireGuard LLC (Jason A. Donenfeld)
+    License: MIT (Windows client)
+    Official source: https://www.wireguard.com
+    Note: "WireGuard" is a registered trademark of Jason A. Donenfeld.

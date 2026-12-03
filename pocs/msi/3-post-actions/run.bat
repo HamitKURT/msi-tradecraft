@@ -1,0 +1,6 @@
+@echo off
+echo [*] Starting web server...
+start "POC-WebServer" cmd /c "cd /d "%~dp0www" && python -m http.server 8000"
+timeout /t 2 /nobreak >nul
+echo [*] Installing MSI...
+msiexec /i "%~dp0build\poc-3-post-actions.msi" ALLUSERS="" /q

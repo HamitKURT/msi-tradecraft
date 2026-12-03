@@ -1,0 +1,15 @@
+[project]
+name = "msidump"
+version = "0.2"
+requires-python = ">=3.13,<3.14"
+dependencies = [
+    "olefile",
+    "colorama",
+    "prettytable>=3.5",
+    "pefile",
+    "cabarchive",
+    "pywin32",
+    "python-magic",
+    "python-magic-bin; sys_platform == 'win32' or sys_platform == 'darwin'",
+]
+
