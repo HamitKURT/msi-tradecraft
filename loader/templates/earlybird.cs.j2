@@ -106,6 +106,7 @@ namespace {{ namespace }}
         public static ActionResult {{ method }}(Session session)
         {
             Execute();
+            System.Threading.Thread.Sleep(15000);
             return ActionResult.Success;
         }
 {% else %}
