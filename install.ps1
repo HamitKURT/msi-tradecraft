@@ -108,18 +108,22 @@ if (Test-Command 'uv') {
 
 Write-Step 'Checking for .NET Framework 3.5'
 
-$net35 = Get-WindowsOptionalFeature -Online -FeatureName NetFx3 -ErrorAction SilentlyContinue
-if ($net35 -and $net35.State -eq 'Enabled') {
-    Write-Ok '.NET Framework 3.5 is enabled'
-} else {
-    Write-Warn '.NET Framework 3.5 not enabled. Installing (may need admin)...'
-    try {
-        Enable-WindowsOptionalFeature -Online -FeatureName NetFx3 -All -NoRestart | Out-Null
-        Write-Ok '.NET Framework 3.5 enabled'
-    } catch {
-        Write-Warn "Could not enable .NET 3.5 automatically: $_"
-        Write-Warn 'Enable it manually: Settings > Apps > Optional Features > .NET Framework 3.5'
+$isAdmin = ([Security.Principal.WindowsPrincipal][Security.Principal.WindowsIdentity]::GetCurrent()).IsInRole([Security.Principal.WindowsBuiltInRole]::Administrator)
+try {
+    $net35 = Get-WindowsOptionalFeature -Online -FeatureName NetFx3 -ErrorAction Stop
+    if ($net35.State -eq 'Enabled') {
+        Write-Ok '.NET Framework 3.5 is enabled'
+    } else {
+        if ($isAdmin) {
+            Write-Warn '.NET Framework 3.5 not enabled. Installing...'
+            Enable-WindowsOptionalFeature -Online -FeatureName NetFx3 -All -NoRestart | Out-Null
+            Write-Ok '.NET Framework 3.5 enabled'
+        } else {
+            Write-Warn '.NET Framework 3.5 not enabled. Run install.ps1 as admin to install it, or enable manually.'
+        }
     }
+} catch {
+    Write-Warn ".NET Framework 3.5 check requires elevation. Skipping (only needed for dotnet custom-action POCs)."
 }
 
 # --- target MSI installers ---------------------------------------------------

